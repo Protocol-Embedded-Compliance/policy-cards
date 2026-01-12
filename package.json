@@ -1,0 +1,55 @@
+{
+  "name": "@protocol-embedded-compliance/policy-cards",
+  "version": "0.1.0",
+  "description": "Policy Cards implementation for Protocol-Embedded Compliance - machine-readable runtime governance for AI agents",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": {
+    ".": {
+      "import": "./dist/index.js",
+      "types": "./dist/index.d.ts"
+    }
+  },
+  "files": [
+    "dist",
+    "schemas"
+  ],
+  "scripts": {
+    "build": "tsc",
+    "dev": "tsc --watch",
+    "prepublishOnly": "pnpm build"
+  },
+  "keywords": [
+    "policy-cards",
+    "pec",
+    "protocol-embedded-compliance",
+    "ai-governance",
+    "compliance",
+    "eu-ai-act",
+    "nist-ai-rmf",
+    "iso-42001",
+    "ai-agents",
+    "runtime-governance"
+  ],
+  "author": "Lloyd Jones",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/protocol-embedded-compliance/policy-cards.git"
+  },
+  "homepage": "https://usepec.eu",
+  "peerDependencies": {
+    "@protocol-embedded-compliance/mastra": ">=0.1.0"
+  },
+  "dependencies": {
+    "yaml": "^2.7.0",
+    "ajv": "^8.17.1",
+    "ajv-formats": "^3.0.1"
+  },
+  "devDependencies": {
+    "@protocol-embedded-compliance/mastra": "^0.1.0",
+    "@types/node": "^22.0.0",
+    "typescript": "^5.7.0"
+  }
+}
